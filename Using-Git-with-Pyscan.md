@@ -101,7 +101,8 @@ git reset --hard origin/branch-name
 
 #### THIS CAN BE DANGEROUS AS YOU CAN LOSE A LOT OF YOUR WORK, DO THIS AT YOUR OWN RISK!
 ###
-> :warning: **THIS CAN BE DANGEROUS AS YOU CAN LOSE A LOT OF YOUR WORK, DO THIS AT YOUR OWN RISK!**: Be very careful here!
+> :warning: **THIS CAN BE DANGEROUS AS YOU CAN LOSE A LOT OF YOUR WORK, DO THIS AT YOUR OWN RISK!**:
+
 Furthermore, only do this on your local machine, do not try this on our repository! Instead, if you want a commit reverted on the GitHub repository please submit an issues request for us to handle.
 
 It is HIGHLY recommended you back up your current state to another branch or directory first.
