@@ -1,4 +1,4 @@
-# Best Practices for Using Git With Our Repository
+# Using Git with Pyscan
 
 ## 1. Cloning the Github Repository
 
