@@ -99,8 +99,6 @@ git reset --hard origin/branch-name
 
 ### 2.5 Resetting your Branch to a Previous Commit
 
-> :warning: **THIS CAN BE DANGEROUS AS YOU CAN LOSE A LOT OF YOUR WORK, DO THIS AT YOUR OWN RISK!**
-
 > [!WARNING]
 > **THIS CAN BE DANGEROUS AS YOU CAN LOSE A LOT OF YOUR WORK, DO THIS AT YOUR OWN RISK!**
 
