@@ -97,7 +97,6 @@ Once your work is saved, you can reset to the remote branch's state using the co
 ############## Talk about git stash here before or in replacement of the following reset instructions since it seems like a safer option? ###########################
 
 ### 2.5 Resetting your Branch to a Previous Commit
-############## I think we should include this because this is best practice rather than using revert, but what do you think? #########
 
 #### THIS CAN BE DANGEROUS AS YOU CAN LOSE A LOT OF YOUR WORK, DO THIS AT YOUR OWN RISK!
 ###
