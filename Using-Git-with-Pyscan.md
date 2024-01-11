@@ -89,9 +89,10 @@ Before doing this it is recommended you save your work to a new branch by first 
 
 Once your work is saved, you can reset to the remote branch's state using the commands:
 
-`git fetch origin`
-
-`git reset --hard origin/branch-name`
+```
+git fetch origin
+git reset --hard origin/branch-name
+```
 
 
 ############## Talk about git stash here before or in replacement of the following reset instructions since it seems like a safer option? ###########################
@@ -163,9 +164,10 @@ To resolve this in Microsoft Visual Studio Code (which we recommend) you will be
 If you are not in Visual Studio Code you can manually resolve conflicts by replacing the conflict notations (both brackets and it's contents) with what you want to remain.
 For example, the manually resolved conflict from the conflict listed above (starting with <<<<<<< HEAD) you could keep both the current state of your branch AND the current state of the branch you are merging from by deleting the brackets and separating equal signs:
 
-`Current state of your local branch that is in conflict with the incoming merge`
-
-`Current state of the branch you are merging from that is in conflict with your current branch`
+```
+Current state of your local branch that is in conflict with the incoming merge
+Current state of the branch you are merging from that is in conflict with your current branch
+```
 
 Otherwise, only keep the state you want to finalize and delete everything you don't want included. For example, if you want to implement the incoming change (from the branch you are pulling/merging from) over and instead of your current state, all that would remain of the manually edited conflict is:
 
