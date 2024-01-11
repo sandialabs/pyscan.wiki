@@ -1,4 +1,4 @@
-# Using Git with Pyscan
+# Our Standard for Using Git with Pyscan
 
 ## 1. Cloning the Github Repository
 
