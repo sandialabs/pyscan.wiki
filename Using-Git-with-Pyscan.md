@@ -146,11 +146,13 @@ If there is a conflict and you don't want to resolve it you can abort the merge 
 
 To to resolve conflicts first go through each of the files listed to find the conflicts (there may be more than one instance!). Once in the files, the conflicts will be bracketed in the code with the following syntax:
 
-```<<<<<<< HEAD
+```
+<<<<<<< HEAD
 Current state of your local branch that is in conflict with the incoming merge
 =======
 Current state of the branch you are merging from that is in conflict with your current branch
->>>>>>>```
+>>>>>>>
+```
 
 To resolve this in Microsoft Visual Studio Code (which we recommend) you will be presented with options above the conflict to:
     1. Accept Current Change (to keep the version you have in your current branch)
