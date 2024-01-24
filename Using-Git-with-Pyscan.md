@@ -86,6 +86,8 @@ or to start tracking all untracked files you can use:
 
 `git add -A`
 
+Then you will see your commits include the added files and subsequent changes made to them.
+
 
 ### 2.4 Resetting Your Branch to the Repositories Current State
 
