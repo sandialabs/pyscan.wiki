@@ -81,6 +81,12 @@ You may notice that if you create new files, git will not automatically add them
 
 `git add path/to/my/file.ext`
 
+
+or to start tracking all untracked files you can use:
+
+`git add -A`
+
+
 ### 2.4 Resetting Your Branch to the Repositories Current State
 
 If you want to undo changes to your branch and simply reset to the original state, you can reset your branch to the repositories current state.
