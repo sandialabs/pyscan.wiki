@@ -4,7 +4,7 @@ On this page we would like to highlight publications for which pyscan has contri
 
 # Publications
 
-Basso, Luca, _et al._ "Fabrication of thin diamond membranes by Ne+ implantation." Giant **17**, 100238 (2024).
+1. Basso, Luca, _et al._ "Fabrication of thin diamond membranes by Ne+ implantation." Giant **17**, 100238 (2024).
 
 1. Jones, Aulden, _et al._ "Cryogenic platform to investigate strong microwave cavity-spin coupling in correlated magnetic materials." arXiv:2312.04750 (2023).
 
