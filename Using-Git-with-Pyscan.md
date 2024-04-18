@@ -88,6 +88,8 @@ or to start tracking all untracked files you can use:
 
 Then you will see your commits include the added files and subsequent changes made to them.
 
+For these changes to be recognized by auto-versioning and included in the changelog, precede your commit comments with the conventional commit syntax which can be found here: https://github.com/sandialabs/pyscan/wiki/Git-%E2%80%90-Conventional-Commits-(Reference).
+
 
 ### 2.4 Resetting Your Branch to the Repositories Current State
 
