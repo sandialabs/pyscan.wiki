@@ -20,8 +20,10 @@ On this page we would like to highlight publications for which pyscan has contri
 
 1. Titze, Michael, _et al_. "In situ ion counting for improved implanted ion error rate and silicon vacancy yield uncertainty." Nano Letters **22**, 3212 (2022).
 
-# Past Contributors
+# Past and Current Contributors
 
 - Luca Basso
 - Jake Henshaw
 - Mike Lilly
+- Jasmine Mah
+- Ryan Brost
