@@ -8,6 +8,22 @@ for example, your commit for a feature may look like this:
 
 \
 Please include a helpful comment after your conventional commit since these will be automatically included into the changelog to document the change(s) made in this commit.
-
 \
-Learn more here: https://kapeli.com/cheat_sheets/Conventional_Commits.docset/Contents/Resources/Documents/index
+\
+For major breaking changes to pyscan please include:\
+`BREAKING CHANGE:` in your commit.
+\
+\
+More about breaking changes: \
+"BREAKING CHANGE: a commit that has a footer BREAKING CHANGE: , or appends a ! after the type/scope, introduces a breaking API change (correlating with MAJOR in Semantic Versioning). A BREAKING CHANGE can be part of commits of any type."
+\
+https://www.conventionalcommits.org/en/v1.0.0/#:~:text=BREAKING%20CHANGE%3A%20a%20commit%20that,of%20commits%20of%20any%20type.
+\
+\
+Learn more about conventional commits here:
+\
+https://kapeli.com/cheat_sheets/Conventional_Commits.docset/Contents/Resources/Documents/index
+\
+or here:
+\
+https://www.conventionalcommits.org/en/v1.0.0/#:~:text=BREAKING%20CHANGE%3A%20a%20commit%20that,of%20commits%20of%20any%20type.
