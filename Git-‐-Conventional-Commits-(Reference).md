@@ -10,8 +10,11 @@ for example, your commit for a feature may look like this:
 Please include a helpful comment after your conventional commit since these will be automatically included into the changelog to document the change(s) made in this commit.
 \
 \
-For major breaking changes to pyscan please include:\
+For major breaking changes to pyscan (not drivers) please include:\
 `BREAKING CHANGE:` in your commit.
+\
+\
+Breaking changes to drivers are to be incremented with their in file versions.
 \
 \
 More about breaking changes: \
