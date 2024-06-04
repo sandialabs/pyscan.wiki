@@ -21,6 +21,10 @@ More about breaking changes: \
 "BREAKING CHANGE: a commit that has a footer BREAKING CHANGE: , or appends a ! after the type/scope, introduces a breaking API change (correlating with MAJOR in Semantic Versioning). A BREAKING CHANGE can be part of commits of any type."
 \
 \
+If you need to change a commit's message please follow the documentation for how to do this which can be found here: \
+https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/changing-a-commit-message
+\
+\
 Learn more about conventional commits here:
 \
 https://kapeli.com/cheat_sheets/Conventional_Commits.docset/Contents/Resources/Documents/index
