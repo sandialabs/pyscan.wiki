@@ -14,7 +14,7 @@ For major breaking changes to pyscan (not drivers) please include:\
 `BREAKING CHANGE:` in your commit.
 \
 \
-Breaking changes to drivers are to be incremented with their in file versions.
+Breaking changes to drivers are to be incremented with their in-file version attributes.
 \
 \
 More about breaking changes: \
