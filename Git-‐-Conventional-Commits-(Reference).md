@@ -32,7 +32,8 @@ Be sure to include a descriptive title since titles are used to the change(s) ma
 \
 For major breaking changes to pyscan (not drivers) include `BREAKING CHANGE:` in your commit;
 \
-however, you may want to consult with us first since a fork may be more appropriate.
+however, please consult with us first since such changes may require a forked repository.
+\
 \
 Breaking changes to drivers are to be incremented with their in-file version attributes.
 \
