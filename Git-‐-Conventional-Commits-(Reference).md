@@ -1,4 +1,4 @@
-Use these commit headers for commits to be recognized by auto-versioning and logged to the changelog.
+Using conventional commits is part of coding best practices. They help standardize how we track changes to our repository, and are required for them to be recognized by semantic versioning and automatic changelog logging.
 
 ![image](https://github.com/sandialabs/pyscan/assets/151087253/ae187e59-f779-4f9d-be12-a6c827ad8200)
 
