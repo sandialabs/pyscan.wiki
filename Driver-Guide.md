@@ -70,7 +70,14 @@ class yourNewDriver(InstrumentDriver):
 To see a representative example of a properly formatted doc string complete and in action please reference the Keithley2260B driver (found in pyscan/drivers/keithley2260b.py).
 \
 \
-Note: after every parameter, attribute, and method the contents are indented. Also, primary headers are followed by a line of dashes equal to the number of letters in the header. In the case of attributes, this is followed by a secondary header "(Properties)". Please follow this formatting for your driver to be properly parsed on our read the docs page. Improperly formatted doc strings with fail our auto test driver tests.
+Note: 
+\
+1. All lines are indented by 4 spaces to match the contents of the class, and after every parameter, attribute, or method the contents are indented by 4 more spaces.
+\
+2. Primary headers are followed by a line of dashes equal to the number of letters in the header. In the case of attributes, this is followed by a secondary header "(Properties)". 
+\
+\
+Please follow this formatting for your driver to be properly parsed on our read the docs page. Improperly formatted doc strings with fail our auto test driver tests.
 
 ### Making a Serial Driver
 *placeholder*
