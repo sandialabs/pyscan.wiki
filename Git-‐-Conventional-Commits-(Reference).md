@@ -50,5 +50,5 @@ and here: \
 https://www.conventionalcommits.org/en/v1.0.0/#:~:text=BREAKING%20CHANGE%3A%20a%20commit%20that,of%20commits%20of%20any%20type.
 \
 \
-Or how to change a past commit's message please follow the documentation for how to do this found here: \
+To change a past commit's message please follow the documentation for how to do this found here: \
 https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/changing-a-commit-message
