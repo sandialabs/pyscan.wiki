@@ -42,7 +42,7 @@ class yourNewDriver(InstrumentDriver):
 
     Parameters
     ----------
-    instrument:
+    instrument :
         Visa string or an instantiated instrument (return value from
         :func:`.new_instrument`)
 
