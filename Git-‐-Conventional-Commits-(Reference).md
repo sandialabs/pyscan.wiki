@@ -1,4 +1,4 @@
-Using conventional commits is part of coding best practices. They help standardize how we track changes to our repository. They are required to be recognized by semantic versioning and automatic changelog logging.
+Using conventional commits is part of coding best practices. They help standardize how we track changes to our repository. They are required to be recognized by semantic versioning and compiling our automatic changelog.
 
 ![image](https://github.com/sandialabs/pyscan/assets/151087253/ae187e59-f779-4f9d-be12-a6c827ad8200)
 
