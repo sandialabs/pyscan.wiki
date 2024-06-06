@@ -3,12 +3,13 @@ Use these commit headers for commits to be recognized by auto-versioning and log
 ![image](https://github.com/sandialabs/pyscan/assets/151087253/ae187e59-f779-4f9d-be12-a6c827ad8200)
 
 for example, a basic commit for a feature may look like this:
-
+\
 `git commit -am "feat: Now able to self-serve ice cream."`
 \
 \
 \
-This is great; however, we want to add details to these commits to further clarify and link them to their area of relevance.
+This is a great start; however, we want to add details to these commits to further clarify and link them to their area of relevance.
+\
 \
 Detailed conventional commits are formatted as: `<tag>(<detail>): <Title>` 
 \
@@ -18,6 +19,7 @@ Suitable details include:
 `plotting`
 `tests`
 and more.
+\
 \
 An example of how your detailed commit might look is:
 \
