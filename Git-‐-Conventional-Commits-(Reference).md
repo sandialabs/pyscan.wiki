@@ -23,11 +23,11 @@ An example of how your detailed commit might look is:
 
 `git commit -am "fix(driver): Stanford830 spark_xy property incorrect return type fixed."`
 
+Be sure to include a descriptive title which will help us track the change(s) made in this commit since titles are included in the changelog.
 \
-Please include a helpful comment after your conventional commit since these will be automatically included into the changelog to document the change(s) made in this commit.
 \
-\
-For major breaking changes to pyscan (not drivers) please include:\
+For major breaking changes to pyscan (not drivers) please include:
+
 `BREAKING CHANGE:` in your commit.
 \
 \
@@ -42,10 +42,8 @@ To change a commit's message please follow the documentation for how to do this 
 https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/changing-a-commit-message
 \
 \
-Learn more about conventional commits here:
-\
+Learn more about conventional commits here: \
 https://kapeli.com/cheat_sheets/Conventional_Commits.docset/Contents/Resources/Documents/index
 \
-and here:
-\
+and here: \
 https://www.conventionalcommits.org/en/v1.0.0/#:~:text=BREAKING%20CHANGE%3A%20a%20commit%20that,of%20commits%20of%20any%20type.
