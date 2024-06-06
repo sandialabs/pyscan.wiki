@@ -77,7 +77,7 @@ Note:
 2. Primary headers are followed by a line of dashes equal to the number of letters in the header. In the case of attributes, this is followed by a secondary header `(Properties)`. 
 \
 \
-Please follow this formatting for your driver to be properly parsed on our read the docs page. Improperly formatted doc strings with fail our auto test driver tests.
+Please follow this formatting for your driver to be properly parsed on our read the docs page. Improperly formatted doc strings will fail our auto test driver tests.
 
 ### Making a Serial Driver
 *placeholder*
