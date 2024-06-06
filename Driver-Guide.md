@@ -71,10 +71,10 @@ To see a representative example of a properly formatted doc string complete and 
 \
 \
 Note: 
-\
-1. All lines are indented by 4 spaces to match the contents of the class, and after every parameter, attribute, or method the contents are indented by 4 more spaces.
-\
-2. Primary headers are followed by a line of dashes equal to the number of letters in the header. In the case of attributes, this is followed by a secondary header "(Properties)". 
+
+1. All lines are indented by 4 spaces to match the contents of the class, and after every parameter, attribute, or method the corresponding contents are indented by 4 more spaces.
+
+2. Primary headers are followed by a line of dashes equal to the number of letters in the header. In the case of attributes, this is followed by a secondary header `(Properties)`. 
 \
 \
 Please follow this formatting for your driver to be properly parsed on our read the docs page. Improperly formatted doc strings with fail our auto test driver tests.
