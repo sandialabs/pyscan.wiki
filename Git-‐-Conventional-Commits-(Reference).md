@@ -2,9 +2,24 @@ Use these commit headers for commits to be recognized by auto-versioning and log
 
 ![image](https://github.com/sandialabs/pyscan/assets/151087253/ae187e59-f779-4f9d-be12-a6c827ad8200)
 
-for example, your commit for a feature may look like this:
+for example, a basic commit for a feature may look like this:
 
 `git commit -am "feat: Now able to self-serve ice cream."`
+
+however, we want to add details to these commits to further clarify and link them to their area of relevance.
+
+These are formatted as: `<tag>(<detail>): <Title>` 
+
+Suitable details include:
+`driver`
+`core`
+`plotting`
+`tests`
+and more.
+
+An example of how your clarified commit might look is:
+
+`git commit -am "fix(driver): Stanford830 spark_xy property incorrect return type fixed."`
 
 \
 Please include a helpful comment after your conventional commit since these will be automatically included into the changelog to document the change(s) made in this commit.
