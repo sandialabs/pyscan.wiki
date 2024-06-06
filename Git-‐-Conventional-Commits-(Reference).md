@@ -6,7 +6,9 @@ for example, a basic commit for a feature may look like this:
 
 `git commit -am "feat: Now able to self-serve ice cream."`
 
-however, we want to add details to these commits to further clarify and link them to their area of relevance.
+\
+
+This is great; however, we want to add details to these commits to further clarify and link them to their area of relevance.
 
 Detailed conventional commits are formatted as: `<tag>(<detail>): <Title>` 
 
@@ -17,7 +19,7 @@ Suitable details include:
 `tests`
 and more.
 
-An example of how your clarified commit might look is:
+An example of how your detailed commit might look is:
 
 `git commit -am "fix(driver): Stanford830 spark_xy property incorrect return type fixed."`
 
