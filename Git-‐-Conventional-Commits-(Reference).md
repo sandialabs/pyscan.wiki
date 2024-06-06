@@ -5,9 +5,8 @@ Use these commit headers for commits to be recognized by auto-versioning and log
 for example, a basic commit for a feature may look like this:
 
 `git commit -am "feat: Now able to self-serve ice cream."`
-
 \
-
+\
 This is great; however, we want to add details to these commits to further clarify and link them to their area of relevance.
 
 Detailed conventional commits are formatted as: `<tag>(<detail>): <Title>` 
