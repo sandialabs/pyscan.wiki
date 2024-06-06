@@ -34,7 +34,8 @@ Each of these sections are to be separated by new lines and follow our standard 
 \
 \
 A proper doc string is formatted as follows:
-```class yourNewDriver(InstrumentDriver):
+```
+class yourNewDriver(InstrumentDriver):
     '''
     Class to <describe it here>...
     <more description (optional)> ....
