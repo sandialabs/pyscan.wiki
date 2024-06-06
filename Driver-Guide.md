@@ -30,7 +30,7 @@ Then name and create your new class to inherit from InstrumentDriver:
 #### Doc Strings
 Include a doc string for your driver as the first lines in your new class. The doc string should begin with a description of the new driver class. Doc strings account for all `Parameters`, `Attributes`, and `Methods`.
 \
-Each of these sections are to be separated with new lines and follow a standard format and be separated with new lines. following the keithley2260b.py driver which is representative of how doc strings should be formatted.
+Each of these sections are to be separated by new lines and follow our standard format as well as syntax closely.
 \
 \
 A proper doc string is formatted as follows:
@@ -39,10 +39,34 @@ A proper doc string is formatted as follows:
     Class to <describe it here>...
     <more description (optional)> ....
 
+    Parameters
+    ----------
+    instrument:
+        Visa string or an instantiated instrument (return value from
+        :func:`.new_instrument`)
 
+    Attributes
+    ----------
+    (Properties)
+    prop1 : int
+        <prop1 description>
+    prop2 : str
+        <prop2 description>
+    prop3 : <return type>
+        <prop3 description>
 
+    Methods
+    -------
+    method1()
+        <method1 description>
+    method2()
+        <method2 description>
 
-Note: after every parameter, attribute, and method the contents are indented. Also, the "Attributes" header is followed by a line of 10 dashes which is followed by a secondary header "(Properties)". Please follow this formatting for your driver to be properly parsed on our read the docs page. Improperly formatted doc strings with fail our auto test driver tests.
+\
+To see a complete example of a properly formatted doc string in action please reference the keithley2260b.py driver, which is representative of how doc strings should be formatted.
+\
+\
+Note: after every parameter, attribute, and method the contents are indented. Also, primary headers are followed by a line of dashes equal to the number of letters in the header. In the case of attributes, this is followed by a secondary header "(Properties)". Please follow this formatting for your driver to be properly parsed on our read the docs page. Improperly formatted doc strings with fail our auto test driver tests.
 
 ### Making a Serial Driver
 *placeholder*
