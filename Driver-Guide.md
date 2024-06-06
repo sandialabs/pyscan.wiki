@@ -13,8 +13,6 @@ Select the driver you want to use. Is it a pyvisa or a serial driver? Depending 
 *placeholder*
 
 ## How to Make a Driver
-
-### Identify the Driver Type
 Is the driver you are trying to make a pyvisa driver, or a serial driver? Identify this first and proceed with the corresponding section.
 
 ### Making a Pyvisa Driver
