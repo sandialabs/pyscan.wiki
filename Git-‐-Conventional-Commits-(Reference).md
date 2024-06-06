@@ -9,21 +9,23 @@ for example, a basic commit for a feature may look like this:
 \
 \
 This is great; however, we want to add details to these commits to further clarify and link them to their area of relevance.
-
+\
 Detailed conventional commits are formatted as: `<tag>(<detail>): <Title>` 
-
+\
 Suitable details include:
 `driver`
 `core`
 `plotting`
 `tests`
 and more.
-
+\
 An example of how your detailed commit might look is:
-
+\
 `git commit -am "fix(driver): Stanford830 spark_xy property incorrect return type fixed."`
-
+\
+\
 Be sure to include a descriptive title which will help us track the change(s) made in this commit since titles are included in the changelog.
+\
 \
 \
 For major breaking changes to pyscan (not drivers) please include:
