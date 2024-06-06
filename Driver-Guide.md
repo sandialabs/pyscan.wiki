@@ -61,7 +61,9 @@ A proper doc string is formatted as follows:
         <method1 description>
     method2()
         <method2 description>
+    '''
 
+    def __init__(self, instrument, debug=False):```
 \
 To see a complete example of a properly formatted doc string in action please reference the keithley2260b.py driver, which is representative of how doc strings should be formatted.
 \
