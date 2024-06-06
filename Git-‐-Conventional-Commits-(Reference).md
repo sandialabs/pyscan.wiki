@@ -8,7 +8,7 @@ for example, a basic commit for a feature may look like this:
 
 however, we want to add details to these commits to further clarify and link them to their area of relevance.
 
-These are formatted as: `<tag>(<detail>): <Title>` 
+Detailed conventional commits are formatted as: `<tag>(<detail>): <Title>` 
 
 Suitable details include:
 `driver`
