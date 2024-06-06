@@ -7,9 +7,7 @@ for example, a basic commit for a feature may look like this:
 `git commit -am "feat: Now able to self-serve ice cream."`
 \
 \
-\
 This is a great start; however, we want to add details to these commits to further clarify and link them to their area of relevance.
-\
 \
 Detailed conventional commits are formatted as: `<tag>(<detail>): <Title>` 
 \
@@ -25,7 +23,6 @@ An example of how your detailed commit might look is:
 \
 `git commit -am "fix(driver): Stanford830 spark_xy property incorrect return type fixed."`
 \
-\
 Be sure to include a descriptive title since titles are used to the change(s) made in this commit and included in the changelog.
 \
 \
@@ -33,7 +30,6 @@ Be sure to include a descriptive title since titles are used to the change(s) ma
 For major breaking changes to pyscan (not drivers) include `BREAKING CHANGE:` in your commit;
 \
 however, please consult with us first since such changes may require the repository to be forked.
-\
 \
 Breaking changes to drivers are to be incremented with their in-file version attributes.
 \
