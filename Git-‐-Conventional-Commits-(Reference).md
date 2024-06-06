@@ -39,11 +39,8 @@ Breaking changes to drivers are to be incremented with their in-file version att
 \
 \
 More about breaking changes: \
-"BREAKING CHANGE: a commit that has a footer BREAKING CHANGE: , or appends a ! after the type/scope, introduces a breaking API change (correlating with MAJOR in Semantic Versioning). A BREAKING CHANGE can be part of commits of any type."
+`BREAKING CHANGE: a commit that has a footer BREAKING CHANGE: , or appends a ! after the type/scope, introduces a breaking API change (correlating with MAJOR in Semantic Versioning). A BREAKING CHANGE can be part of commits of any type.`
 \
-\
-To change a commit's message please follow the documentation for how to do this found here: \
-https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/changing-a-commit-message
 \
 \
 Learn more about conventional commits here: \
@@ -51,3 +48,7 @@ https://kapeli.com/cheat_sheets/Conventional_Commits.docset/Contents/Resources/D
 \
 and here: \
 https://www.conventionalcommits.org/en/v1.0.0/#:~:text=BREAKING%20CHANGE%3A%20a%20commit%20that,of%20commits%20of%20any%20type.
+\
+\
+Or how to change a past commit's message please follow the documentation for how to do this found here: \
+https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/changing-a-commit-message
