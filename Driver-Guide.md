@@ -4,18 +4,39 @@
 Drivers are classes designed to connect with specific instruments. They generally include an instrument parameter that is used by pyvisa to connect to the target instrument, attributes (or properties) including instrument settings that are controlled or measured as variables in or outputs of experiments, and methods that can be called to perform specific functions.
 
 ## Using a Driver
-Select the driver you want to use. Is it a PyVISA or a serial driver? Depending on this, they behave a little differently.
+Select the driver you want to use. Is it a PyVISA or a serial driver? Depending on this, they behave differently.
 
 ### Using PyVISA Drivers
 To use a PyVISA driver, first import the following packages:\
 `from pyvisa import ResourceManager, VisaIOError`
 
+#### Identifying and Initializing
 Next, we want to set up and call on the resource manager to see what instruments are connected to our device. This can be done with the following code:
 ```
 rm = ResourceManager()
 rs = rm.list_resources()
 print(rs)
 ```
+This will provide a tuple of the available resources (or connected instruments); however, it may be difficult to identify the instrument you are looking for. Many instruments include the ability to query their I.D. by adding the following code or similar:
+```
+for r in rs:
+    # Connect to the instrument
+    res = rm.open_resource(r)
+    try:
+        # Try to query the I.D. of the instrument
+        name = res.query('*IDN?')
+        # If found, print the resource as well as the I.D.
+        print(r, name)
+    except VisaIOError:
+        pass
+    # Important. Close the connection.
+    res.close()
+```
+This may help to identify the instrument you are looking for if you have more than one connected; however, if one has an open connection it may inhibit the ability to query the I.D.'s of other drivers. In this case, you may want to include an if statement to skip these drivers in the for loop above. An example of this is:
+```
+if r == 'ASRL3::INSTR': continue
+```
+Once you have identified
 
 ### Using Serial Drivers
 *placeholder*
