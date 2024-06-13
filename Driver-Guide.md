@@ -7,7 +7,7 @@ Drivers are classes designed to connect with specific instruments. They generall
 Select the driver you want to use. Is it a PyVISA or a serial driver? Depending on this, they behave differently.
 
 ### Using PyVISA Drivers
-To use a PyVISA driver, first import the following packages:\
+To use a PyVISA driver, first import the following packages:
 ```
 import pyscan as ps
 from pyvisa import ResourceManager, VisaIOError
