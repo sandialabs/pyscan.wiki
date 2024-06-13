@@ -4,10 +4,18 @@
 Drivers are classes designed to connect with specific instruments. They generally include an instrument parameter that is used by pyvisa to connect to the target instrument, attributes (or properties) including instrument settings that are controlled or measured as variables in or outputs of experiments, and methods that can be called to perform specific functions.
 
 ## Using a Driver
-Select the driver you want to use. Is it a pyvisa or a serial driver? Depending on this, they behave a little differently.
+Select the driver you want to use. Is it a PyVISA or a serial driver? Depending on this, they behave a little differently.
 
-### Using Pyvisa Drivers
-*placeholder*
+### Using PyVISA Drivers
+To use a PyVISA driver, first import the following packages:\
+`from pyvisa import ResourceManager, VisaIOError`
+
+Next, we want to set up and call on the resource manager to see what instruments are connected to our device. This can be done with the following code:
+```
+rm = ResourceManager()
+rs = rm.list_resources()
+print(rs)
+```
 
 ### Using Serial Drivers
 *placeholder*
