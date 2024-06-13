@@ -73,6 +73,19 @@ PyVISA drivers automatically inherit from InstrumentDriver, a pyscan class that 
 
 Learn more about instrument driver here:
 https://pyscan.readthedocs.io/en/latest/api/drivers.html#pyscan.drivers.instrument_driver.InstrumentDriver
+#### Manually Querying and Changing Driver Parameters
+*placeholder*
+
+#### Automating Experiments with Drivers
+Please see our demo notebooks to see how you can run your experiments automatically and control multiple devices simultaneously. You would simply replace the devices listed with your own. For example, in the first demo notebook you could replace:
+```
+devices.v1 = ps.TestVoltage()
+```
+with
+```
+devices.srs830 = ps.Stanford830(res)
+```
+etc. From there you can control the parameters to your liking for your experiment.
 
 ### Using Serial Drivers
 *placeholder*
