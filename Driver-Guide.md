@@ -54,7 +54,7 @@ Once you have identified the instruments and know which one you want to connect 
 rm = ResourceManager()
 
 rs = rm.list_resources()
-# print(rs)
+
 for r in rs:
     if r == 'ASRL3::INSTR': continue
     res = rm.open_resource(r)
