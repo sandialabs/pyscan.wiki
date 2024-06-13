@@ -69,6 +69,8 @@ for r in rs:
 
 srs830 = ps.Stanford830(res)
 ```
+PyVISA drivers automatically inherit from InstrumentDriver, a pyscan class that standardizes how PyVISA drivers are initialized and includes valuable methods for using drivers, extracting data from them, setting up experiments, and ensuring that driver meta data will be saved.
+
 ### Using Serial Drivers
 *placeholder*
 
