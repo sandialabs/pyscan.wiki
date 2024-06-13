@@ -83,9 +83,15 @@ This can also be done for instrument attributes, such as `phase`. To get the doc
 ```
 srs830.phase?
 ```
-To understand drivers and their contents, doc strings are your best friend.
+To understand drivers and their components, doc strings are your best friend.
 \
 \
+Parameters:\
+Parameters are the inputs (required) for initializing the driver. Generally, this will be the pyvisa class, visa string, or an instantiated instrument.
+\
+\
+Attributes/Properties:\
+Attributes are the properties of the instrument that can be queried and/or written. Read-only properties can be read by simply calling the property `srs830.phase` or `srs830._phase` but cannot be written to. Write-only properties can be written by declaring the property equal to your target change `srs830.phase = 30` but cannot be read. Read and write properties can be read and written to in the same way, but without the exclusive restriction.
 
 #### Automating Experiments with Drivers
 Please see our demo notebooks to see how you can run your experiments automatically and control multiple devices simultaneously. You would simply replace the devices listed with your own. For example, in the first demo notebook you could replace:
