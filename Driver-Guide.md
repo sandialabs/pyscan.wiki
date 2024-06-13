@@ -8,7 +8,10 @@ Select the driver you want to use. Is it a PyVISA or a serial driver? Depending 
 
 ### Using PyVISA Drivers
 To use a PyVISA driver, first import the following packages:\
-`from pyvisa import ResourceManager, VisaIOError`
+```
+import pyscan as ps
+from pyvisa import ResourceManager, VisaIOError
+```
 
 #### Identifying and Initializing
 Next, we want to set up and call on the resource manager to see what instruments are connected to our device. This can be done with the following code:
@@ -36,8 +39,36 @@ This may help to identify the instrument you are looking for if you have more th
 ```
 if r == 'ASRL3::INSTR': continue
 ```
-Once you have identified
+An example output may look something like this:
+```
+GPIB0::1::INSTR KEITHLEY INSTRUMENTS INC.,MODEL 2401,4317063,A01 Aug 25 2011 12:57:43/A02  /V/M
 
+GPIB0::8::INSTR Stanford_Research_Systems,SR830,s/n86813,ver1.07 
+
+GPIB0::16::INSTR StanfordResearchSystems,SR620,06481,1.48
+
+GPIB0::30::INSTR Agilent Technologies,33522B,MY57802503,4.00-1.19-2.00-58-00
+```
+Once you have identified the instruments and know which one you want to connect to, you can select it using a unique identifier within the name (or resource r) and create a new instance of the driver. A complete example for how we do this to connect with the Stanford830 is:
+```
+rm = ResourceManager()
+
+rs = rm.list_resources()
+# print(rs)
+for r in rs:
+    if r == 'ASRL3::INSTR': continue
+    res = rm.open_resource(r)
+    try:      
+        name = res.query('*IDN?')
+        if 'SR830' in name:
+            print(r, name)
+            break
+    except VisaIOError:
+        pass
+    res.close()
+
+srs830 = ps.Stanford830(res)
+```
 ### Using Serial Drivers
 *placeholder*
 
