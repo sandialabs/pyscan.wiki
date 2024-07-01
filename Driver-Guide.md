@@ -175,7 +175,7 @@ class yourNewDriver(InstrumentDriver):
     def __init__(self, instrument, debug=False):
 ```
 \
-To see a representative example of a properly formatted doc string complete and in action please reference the [Keithley2260B](https://github.com/sandialabs/pyscan/blob/main/pyscan/drivers/keithley2260b.py) driver (found in pyscan/drivers/keithley2260b.py).
+To see a representative example of a properly formatted doc string complete and in action please reference the [Keithley2260B.](https://github.com/sandialabs/pyscan/blob/main/pyscan/drivers/keithley2260b.py)
 \
 \
 Note: 
