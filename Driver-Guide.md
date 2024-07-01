@@ -1,7 +1,15 @@
 # Pyscan Driver Guide
 
 ## What are drivers?
-Drivers are classes designed to connect with specific instruments. They generally include an instrument parameter that is used by pyvisa to connect to the target instrument, attributes (or properties) including instrument settings that are controlled or measured as variables in or outputs of experiments, and methods that can be called to perform specific functions.
+Drivers are classes designed to connect with specific instruments. They generally include:\
+1. An instrument parameter that is used to connect to the target instrument.\
+2. Attributes (or properties) including instrument settings that are controlled or measured as variables in or outputs of experiments.\
+3. Methods that can be called to perform specific functions.
+\
+\
+Using these 3 features of driver classes enables us to interface with instruments, design experiments, and run them efficiently.
+\
+If a driver doesn't already exist, you can [make your own.](https://github.com/sandialabs/pyscan/wiki/Driver-Guide#how-to-make-a-driver)
 
 ## Using a Driver
 Select the driver you want to use. Is it a PyVISA or a serial driver? Depending on this, they behave differently.
