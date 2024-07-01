@@ -1,9 +1,9 @@
 # Pyscan Driver Guide
 
 ## What are drivers?
-Drivers are classes designed to connect with specific instruments. They generally include:\
-1. An instrument parameter that is used to connect to the target instrument.\
-2. Attributes (or properties) including instrument settings that are controlled or measured as variables in or outputs of experiments.\
+Drivers are classes designed to connect with specific instruments. They generally include:
+1. An instrument parameter that is used to connect to the target instrument.
+2. Attributes (or properties) including instrument settings that are controlled or measured as variables in or outputs of experiments.
 3. Methods that can be called to perform specific functions.
 \
 \
