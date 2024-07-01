@@ -6,7 +6,6 @@ Drivers are classes designed to connect with specific instruments. There are 3 m
 2. Attributes (or properties) including instrument settings that are controlled or measured as variables in, or outputs of, experiments.
 3. Methods that can be called to perform specific functions.
 \
-\
 >If a driver doesn't already exist, you can [make your own.](https://github.com/sandialabs/pyscan/wiki/Driver-Guide#how-to-make-a-driver)
 
 ## Using a Driver
