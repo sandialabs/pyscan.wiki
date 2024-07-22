@@ -12,6 +12,7 @@ Drivers are classes designed to connect with specific instruments. There are 3 m
 Select the driver you want to use. Is it a PyVISA or a serial driver? Depending on this, they behave differently.
 
 ### Using PyVISA Drivers
+####
 To use a PyVISA driver, first import the following packages:
 ```
 import pyscan as ps
@@ -19,61 +20,30 @@ from pyvisa import ResourceManager, VisaIOError
 ```
 
 #### Identifying and Initializing
-Next, we want to set up and call on the resource manager to see what instruments are connected to our device. This can be done with the following code:
+To identify, connect with, and initialize an instrument, we will use its corresponding driver class; however, we must first identify the instruments address.\
+\
+This is accomplished by using our built-in get_resources() function. This returns a dictionary of resource addresses paired with their instrument ID strings (if available), which will also print them for you by default. We can call it using the following code:
 ```
-rm = ResourceManager()
-rs = rm.list_resources()
-print(rs)
+ps.get_resources()
 ```
-This will provide a tuple of the available resources (or connected instruments); however, it may be difficult to identify the instrument you are looking for. Many instruments include the ability to query their I.D. by adding the following code or similar:
+An example output might look something like this:
 ```
-for r in rs:
-    # Connect to the instrument
-    res = rm.open_resource(r)
-    try:
-        # Try to query the I.D. of the instrument
-        name = res.query('*IDN?')
-        # If found, print the resource as well as the I.D.
-        print(r, name)
-    except VisaIOError:
-        pass
-    # Important. Close the connection.
-    res.close()
-```
-This may help to identify the instrument you are looking for if you have more than one connected; however, if one has an open connection it may inhibit the ability to query the I.D.'s of other drivers. In this case, you may want to include an if statement to skip these drivers in the for loop above. An example of this is:
-```
-if r == 'ASRL3::INSTR': continue
-```
-An example output may look something like this:
-```
-GPIB0::1::INSTR KEITHLEY INSTRUMENTS INC.,MODEL 2401,4317063,A01 Aug 25 2011 12:57:43/A02  /V/M
+ASRL3::INSTR Keithley Instruments Inc.,Model 2260B-80-27,1403238,01.72.20150702
 
-GPIB0::8::INSTR Stanford_Research_Systems,SR830,s/n86813,ver1.07 
-
-GPIB0::16::INSTR StanfordResearchSystems,SR620,06481,1.48
+GPIB0::8::INSTR Stanford_Research_Systems,SR830,s/n86813,ver1.07
 
 GPIB0::30::INSTR Agilent Technologies,33522B,MY57802503,4.00-1.19-2.00-58-00
 ```
-Once you have identified the instruments and know which one you want to connect to, you can select it using a unique identifier within the name (or resource r) and create a new instance of the driver. A complete example for how we do this to connect with the Stanford830 is:
+\
+We can then capture and connect to an instrument using its address string as the input parameter for initializing our instance of the driver class. For the Stanford 830 and given the above output we would write:
 ```
-rm = ResourceManager()
-
-rs = rm.list_resources()
-
-for r in rs:
-    if r == 'ASRL3::INSTR': continue
-    res = rm.open_resource(r)
-    try:      
-        name = res.query('*IDN?')
-        if 'SR830' in name:
-            print(r, name)
-            break
-    except VisaIOError:
-        pass
-    res.close()
-
-srs830 = ps.Stanford830(res)
+srs830 = ps.Stanford830('GPIB0::8::INSTR')
 ```
+To verify that we are connected to the instrument we can query one of its attributes, such as by using `srs830.phase` and evaluating the response. Additionally, we may now change an instruments property, i.e. `srs830.phase = 0` to make sure our instrument is connected and registering changes. Now connected you are ready to start using your instrument!
+
+>Note: Some instrument properties may not be changed, such as read-only properties or interdependent properties that are limited by the current status of other instrument settings. Other properties are write-only and cannot be queried. If you encounter an issue verifying that you are connected to your instrument, please make sure you are working with a independent, read and write property before assuming your connection failed.
+
+#### More about PyVISA drivers
 PyVISA drivers automatically inherit from InstrumentDriver, a pyscan class that standardizes how PyVISA drivers are initialized and includes valuable methods for using drivers, extracting data from them, setting up experiments, and ensuring that driver meta data will be saved.
 
 Learn more about instrument driver here:
