@@ -59,13 +59,11 @@ This can also be done for instrument parameters, attributes, and methods, such a
 srs830.phase?
 ```
 To understand drivers and their components, doc strings are your best friend.
-\
-\
-Parameters:\
+
+##### Parameters:
 Parameters are the inputs (required) for initializing the driver. Generally, this will be the pyvisa class, visa string, or an instantiated instrument.
-\
-\
-Attributes/Properties:\
+
+##### Attributes/Properties:
 Attributes are the properties of the instrument that can be queried and/or written.
 \
 Read-only properties can be read by simply calling the property `srs830.phase` or `srs830._phase` but cannot be written to. 
@@ -73,9 +71,8 @@ Read-only properties can be read by simply calling the property `srs830.phase` o
 Write-only properties can be written by declaring the property equal to your target change `srs830.phase = 30` but cannot be read. 
 \
 Read and write properties can be read and written to in the same way, but without the exclusive restriction.
-\
-\
-Methods:\
+
+##### Methods:
 Methods can be called in the same manner as parameters, but may include unique inputs. Please reference the doc strings to understand what inputs are required to call each method.
 
 #### Automating Experiments with Drivers
@@ -111,7 +108,7 @@ Include a doc string for your driver as the first lines in your new class. The d
 Each of these sections are to be separated by new lines and follow our standard format as well as syntax closely.
 \
 \
-A proper doc string is formatted as follows:
+A proper doc string format is as follows:
 ```
 class yourNewDriver(InstrumentDriver):
     '''
