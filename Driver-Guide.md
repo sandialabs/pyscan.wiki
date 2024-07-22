@@ -41,7 +41,7 @@ srs830 = ps.Stanford830('GPIB0::8::INSTR')
 ```
 To verify that we are connected to the instrument we can query one of its attributes, such as by using `srs830.phase` and evaluating the response. Additionally, we may now change an instruments property, i.e. `srs830.phase = 0` to make sure our instrument is connected and registering changes. Now connected you are ready to start using your instrument!
 
->Note: Some instrument properties may not be changed, such as read-only properties or interdependent properties that are limited by the current status of other instrument settings. Other properties are write-only and cannot be queried. If you encounter an issue verifying that you are connected to your instrument, please make sure you are working with a independent, read and write property before assuming your connection failed.
+>Note: These test may fail when attempted with properties that cannot be read or written to, either because they are read or write only properties, or they are interdependent properties currently limited by another setting. If you encounter an issue verifying that you are connected to your instrument, please make sure you are working with an independent, read and write property before assuming your connection failed. Learn more about read and write only settings here.
 
 #### More about PyVISA drivers
 PyVISA drivers automatically inherit from InstrumentDriver, a pyscan class that standardizes how PyVISA drivers are initialized and includes valuable methods for using drivers, extracting data from them, setting up experiments, and ensuring that driver meta data will be saved.
