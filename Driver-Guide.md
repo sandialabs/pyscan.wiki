@@ -153,6 +153,29 @@ Note:
 
 >Please follow this formatting for your driver to be properly parsed on our read the docs page. Improperly formatted doc strings will fail our auto test driver tests.
 
+### Testing a Pyvisa Driver
+Pyscan has a built-in automatic testing for pyvisa drivers. That new drivers or changes to old drivers should pass when connected to the instrument. Here's how to implement it.
+
+First check if the driver you want to test already has a test notebook in the `drivers_test_notebooks` directory.
+
+> Please note: you assume responsibility for the potential consequences that can come from testing a driver that is not properly set up and agree to read and follow these instructions to ensure no harm comes to you, your instruments, and/or anyone else from improper use of our test unit.
+
+#### The Driver Already Has a Test Notebook
+ If the driver already has a test notebook, simply run the test notebook to see if it passes. Test logs storing results and driver test history are stored in `pyscan/drivers/testing/driver_test_logs`. If the driver fails the tests, the driver test logs are a good resource for evaluating the last time it passed the test cases, which can help narrow down what variables have changed since then that could be causing it to fail.
+
+#### Making a New Test Notebook
+If the driver doesn't already have a test notebook and you want to make one for it, it is important to first understand that by default, the driver's test unit will cycle through all the possible settings included in a driver except for settings that are blacklisted. 
+
+> [!WARNING]
+> If cycling through a setting on your instrument could cause a safety issue, damage the instrument, or cause unintended consequences with an experiment that is set up before/while testing, be sure to blacklist it in the driver itself as a `black_list_for_testing` attribute in your drivers __init__.
+
+Furthermore, you will want to check your drivers manual to blacklist interdependent settings as well. Interdependent settings will generally fail the tests because the range of what they can be set to is dependent on another setting. 
+/
+The automatic tests are safeguarded so that they can't be run on a driver without a `black_list_for_testing` attribute. This is so experimentalists must acknowledge and consider the importance of a blacklist for testing. If there are no settings to blacklist, simply include it as an empty list to enable testing.
+
+
+
+
 ### Making a Serial Driver
 *placeholder*
 
