@@ -158,7 +158,7 @@ Pyscan has a built-in automatic testing for pyvisa drivers. That new drivers or 
 
 First check if the driver you want to test already has a test notebook in the `drivers_test_notebooks` directory.
 
-> Please note: you assume responsibility for the potential consequences that can come from testing a faulty driver and agree to read and follow these instructions to ensure no harm comes to you, your instruments, and/or anyone else from improper use of our test unit.
+> Please note: you assume responsibility for the potential consequences that can come from testing a faulty driver. By proceeding you agree to read **and** follow these instructions to ensure no harm comes to you, your instruments, and/or anyone else from improper use of our test unit.
 
 #### The Driver Already Has a Test Notebook
  If the driver already has a test notebook, simply run the test notebook to see if it passes. Test logs storing results and driver test history are stored in `pyscan/drivers/testing/driver_test_logs`. If the driver fails the tests, the driver test logs are a good resource for evaluating the last time it passed the test cases, which can help narrow down what variables have changed since then that could be causing it to fail.
