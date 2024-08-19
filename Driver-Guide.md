@@ -11,6 +11,16 @@ Drivers are classes designed to connect with specific instruments. There are 3 m
 ## Using a Driver
 Select the driver you want to use. Is it a PyVISA or a serial driver? Depending on this, they behave differently.
 
+PyVISA drivers use the "Virtual Instrument Software Architecture" package for python, and as such follow a standard format (seen in the Stanford830 driver) and (should) include this line in the `Parameters` section of their doc string:
+```
+instrument : string or pyvisa :class:`pyvisa.Resource`
+        visa string or an instantiated instrument
+```
+Serial drivers are more nuanced and do not follow as consistent or predictable of a format. They often import their own custom packages common to their name. An example of a serial driver included in pyscan can be found in the `helioscamera.py` as the HeliosSDK, which imports and uses the `from libHeLIC import LibHeLIC` package.
+\
+\
+These patterns can serve as a quick and easy way to differentiate driver types, but if in doubt feel free to reach out!
+
 ### Using PyVISA Drivers
 ####
 To use a PyVISA driver, first import the following packages:
