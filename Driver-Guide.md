@@ -158,7 +158,7 @@ Pyscan has a built-in automatic testing for pyvisa drivers. That new drivers or 
 
 First check if the driver you want to test already has a test notebook in the `drivers_test_notebooks` directory.
 
-> Please note: you assume responsibility for the potential consequences that can come from testing a driver that is not properly set up and agree to read and follow these instructions to ensure no harm comes to you, your instruments, and/or anyone else from improper use of our test unit.
+> Please note: you assume responsibility for the potential consequences that can come from testing a faulty driver and agree to read and follow these instructions to ensure no harm comes to you, your instruments, and/or anyone else from improper use of our test unit.
 
 #### The Driver Already Has a Test Notebook
  If the driver already has a test notebook, simply run the test notebook to see if it passes. Test logs storing results and driver test history are stored in `pyscan/drivers/testing/driver_test_logs`. If the driver fails the tests, the driver test logs are a good resource for evaluating the last time it passed the test cases, which can help narrow down what variables have changed since then that could be causing it to fail.
@@ -167,14 +167,50 @@ First check if the driver you want to test already has a test notebook in the `d
 If the driver doesn't already have a test notebook and you want to make one for it, it is important to first understand that by default, the driver's test unit will cycle through all the possible settings included in a driver except for settings that are blacklisted. 
 
 > [!WARNING]
-> If cycling through a setting on your instrument could cause a safety issue, damage the instrument, or cause unintended consequences with an experiment that is set up before/while testing, be sure to blacklist it in the driver itself as a `black_list_for_testing` attribute in your drivers __init__.
+> If cycling through a setting on your instrument could cause a safety issue, damage the instrument, or cause unintended consequences with an experiment that is set up before/while testing, be sure to blacklist it in the driver itself as a `black_list_for_testing` attribute in your drivers `__init__`.
 
 Furthermore, you will want to check your drivers manual to blacklist interdependent settings as well. Interdependent settings will generally fail the tests because the range of what they can be set to is dependent on another setting. 
-/
+\
+\
 The automatic tests are safeguarded so that they can't be run on a driver without a `black_list_for_testing` attribute. This is so experimentalists must acknowledge and consider the importance of a blacklist for testing. If there are no settings to blacklist, simply include it as an empty list to enable testing.
+\
+\
+Once you understand the risks of testing and have set up your blacklist attribute, you are ready to create your driver test notebook. Follow this template here, which outlines the steps used in our `demo_test_notebook.ipynb` (found in the drivers_test_notebooks directory).
 
+First use get resources to identify your connected instruments address.
+```
+import pyscan as ps
+ps.get_resources()
+```
+in our example, the resource captured is the Stanford Research Systems 830 with the resource address "GPIB0::8::INSTR". Now we can create a new instance of our driver class (in this case the class ps.Stanford830) connected to our instrument as so:
+```
+srs830 = ps.Stanford830("GPIB0::8::INSTR")
+```
+Now we want to check and make sure our device is connected by querying an instrument setting.
+```
+print(srs830.phase)
+```
+Then we can import and implement the test_driver function by passing it the connected instance of our driver class.
+```
+from pyscan.drivers.testing.auto_test_driver import test_driver
+test_driver(srs830)
+```
+#### Your Driver Is Passing
+Assuming you see `Tests passed` your driver is off to a good start; however, the auto test driver is not a complete test for your driver. Most drivers include methods that are difficult to test for automatically as they have unique effects or desired functionality. To test your driver thoroughly, now is the time to add tests for the methods used by your driver.
 
+#### Common issues we've found when testing drivers.
+If a device is failing test cases for a particular property, check the error message. When in doubt, try the following solutions first:
 
+1. Make sure there are no typos, abnormalities, or other mismatches in formatting in the add_device_property section
+for the given property.
+
+2. If the instrument's documentation notes that a property has dependencies, add this to the required black_list_for_testing attribute
+(of type list) in the drivers' `__init__`. For the Stanford830 it looks like this: 
+`self.black_list_for_testing = ['_input_configuration', "_time_constant", "_amplitude", "_power_on_status_clear"]`
+
+3. Check that your driver has a properly formatted doc string that includes all your drivers' attributes.
+
+These are the most common problems we've encountered when testing for the Stanford830.
 
 ### Making a Serial Driver
 *placeholder*
