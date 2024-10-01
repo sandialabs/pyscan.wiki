@@ -103,6 +103,112 @@ etc. From there you can control the parameters to your liking for your experimen
 Is the driver you are trying to make a pyvisa driver, or a serial driver? Identify this first and proceed with the corresponding section.
 
 ### Making a Pyvisa Driver
+The overarching driver template is as follows:
+\
+```
+# -*- coding: utf-8 -*-
+from .instrument_driver import InstrumentDriver
+import numpy as np
+
+class YourNewDriver(InstrumentDriver):
+    '''
+    Class to control <Your Instrument Name>
+
+    Parameters
+    ----------
+    instrument : string or pyvisa :class:`pyvisa.Resource`
+        Visa string or an instantiated instrument
+
+    Attributes
+    ----------
+    (Properties)
+    id : read-only
+        Gets the id string of the device.
+    prop1 : int
+        <prop1 description>
+    prop2 : str
+        <prop2 description>
+    prop3 : <return type>
+        <prop3 description>
+
+    Methods
+    -------
+    method1()
+        <method1 description>
+    method2()
+        <method2 description>
+    '''
+
+    def __init__(self, instrument):
+        super().__init__(instrument)
+        self.debug = False
+        self._version = "1.0.0"
+
+        self.initialize_properties()
+        self.update_properties()
+
+    def initialize_properties(self):
+        '''
+        Initialize the properties of the instrument.
+        '''
+        self.add_device_property({
+            'name': 'id',
+            'query_string': '*IDN?',
+            'read_only': True,
+            'return_type': str})
+
+        self.add_device_property({
+            'name': 'prop1',
+            'write_string': 'PROP1 {}',
+            'query_string': 'PROP1?',
+            'range': [0, 100],
+            'return_type': int})
+
+        self.add_device_property({
+            'name': 'prop2',
+            'write_string': 'PROP2 {}',
+            'query_string': 'PROP2?',
+            'indexed_values': ['option1', 'option2'],
+            'return_type': str})
+
+        self.add_device_property({
+            'name': 'prop3',
+            'write_string': 'PROP3 {}',
+            'query_string': 'PROP3?',
+            'return_type': float})
+
+    def method1(self):
+        '''
+        <method1 description>
+
+        Parameters
+        ----------
+        None
+
+        Returns
+        -------
+        None
+        '''
+        return self.x + self.y
+
+    def method2(self, param):
+        '''
+        <method2 description>
+
+        Parameters
+        ----------
+        param : type
+            <param description>
+
+        Returns
+        -------
+        return_type
+            <return description>
+        '''
+        return self.x * self.y
+```
+\
+#### First Things First
 Pyvisa drivers are classes that inherit from the InstrumentDriver class found in pyscan/drivers/instrument_driver.py file, so the first thing to do is to import Instrument driver:
 \
 `from pyscan.drivers.instrument_driver import InstrumentDriver`
