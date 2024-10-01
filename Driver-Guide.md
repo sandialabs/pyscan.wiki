@@ -103,8 +103,7 @@ etc. From there you can control the parameters to your liking for your experimen
 Is the driver you are trying to make a pyvisa driver, or a serial driver? Identify this first and proceed with the corresponding section.
 
 ### Making a Pyvisa Driver
-The overarching driver template is as follows:
-\
+The overarching driver template for a pysvisa driver is as follows:
 ```
 # -*- coding: utf-8 -*-
 from .instrument_driver import InstrumentDriver
@@ -207,7 +206,6 @@ class YourNewDriver(InstrumentDriver):
         '''
         return self.x * self.y
 ```
-\
 #### First Things First
 Pyvisa drivers are classes that inherit from the InstrumentDriver class found in pyscan/drivers/instrument_driver.py file, so the first thing to do is to import Instrument driver:
 \
