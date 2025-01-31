@@ -1,8 +1,8 @@
 When running pyscan, we typically currently use python 3.12.8, python virtual environments, and jupyter notebooks in visual studio code. 
 
 From an admin user’s account:
-1.	Python environments on SON:
-a)	Install python globally from the python website:
+1. Python environments on SON:
+a. Install python globally from the python website:
 i.	https://www.python.org/downloads/
 ii.	Currently using 3.12.8
 iii.	https://www.python.org/downloads/release/python-3128/
